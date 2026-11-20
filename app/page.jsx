@@ -25,7 +25,7 @@ const JOURNEY = [
   },
   {
     title: 'Walk the radars',
-    body: 'Scope, deliverables, quality, risk, resources and time. The Black Box drafts each one from what you have told it — you decide what stays.',
+    body: 'Scope, deliverables, quality, risk, resources and time. PMWise drafts each one from what you have told it — you decide what stays.',
     status: 'Built',
   },
   {
@@ -331,7 +331,7 @@ export default function Home() {
               href="/philosophy"
               className="inline-flex min-h-[48px] items-center whitespace-nowrap rounded-full bg-white px-[24px] font-display text-[16px] font-semibold text-brand-dark transition-colors hover:bg-brand-50"
             >
-              See inside the black box →
+              See how PMWise thinks →
             </Link>
           </div>
           <div className="rounded-3xl border border-brand-200 bg-brand-50 p-8 sm:p-10">
