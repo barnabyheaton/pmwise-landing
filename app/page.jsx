@@ -365,11 +365,12 @@ export default function Home() {
                 id="price-h"
                 className="max-w-[24ch] font-display text-[clamp(26px,3.4vw,38px)] font-bold leading-[1.1] tracking-[-0.02em] text-brand-dark"
               >
-                Readers are free. People who change things are $5 a month.
+                Readers are free. Everything else is TBC — watch this space.
               </h2>
               <p className="mt-4 max-w-[58ch] text-[17px] leading-[1.55] text-brand-dark/75">
-                Or one lifetime payment for five seats. Nobody is charged until PMWISE is a
-                registered company with lawyer-reviewed terms.
+                The intention was to deliver a powerful service for $1 per week for read/write
+                users, but AI is a new realm and pricing services is still a journey of discovery.
+                Nobody is charged until PMWISE is a registered company with lawyer-reviewed terms.
               </p>
             </div>
             <Link

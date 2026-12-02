@@ -4,16 +4,17 @@ import SiteFooter from '../_components/SiteFooter'
 export const metadata = {
   title: 'Pricing — PMWISE.AI',
   description:
-    'Readers are free. $5 a month for each person who can change things, or one lifetime payment for five seats. Not on sale yet.',
+    'Readers are free. Prices for single seats and group bundles are TBC while we test what PMWISE costs to run. Not on sale yet.',
 }
 
-// ⚠️ The source of truth for every number on this page is pmwise-core
-// docs/concepts/platform/licensing.md §0, §0b, §3a, §4a and §6a. If a price changes there,
-// change it here in the same week — this page drifted for seven weeks once already.
-//
-// GST: only the $5 seat is quoted INCLUSIVE; lifetime and storage are EXCLUSIVE (licensing.md
-// §0b table). PMWISE is not GST-registered today, so the page states the intended basis and
-// charges nothing.
+// ⚠️ PRICES WITHDRAWN, 2 December 2026 — every price is TBC until compute load has been
+// measured. Barnaby's words, which the note below carries nearly verbatim: the intention was a
+// powerful service for $1 per week per read/write user, but AI is a new realm and pricing is
+// still a journey of discovery. See pmwise-core docs/concepts/platform/licensing.md, the banner
+// above §0. Do not put a figure back on this page until he sets one there.
+
+const NOTE_TEXT =
+  "The intention was to deliver a powerful service for $1 per week for read/write users, but AI is a new realm and pricing services is still a journey of discovery. We will be running near real-world scenarios to test compute load etc., and then base our pricing on what is economical according to those figures. We will offer single seats and group bundles, and we are considering lifetime licence models, but for now they're all TBC. Watch this space."
 
 const PLANS = [
   {
@@ -29,29 +30,25 @@ const PLANS = [
     ],
   },
   {
-    name: 'Monthly',
-    price: '$5',
-    unit: 'per read/write person, per month',
-    blurb: 'Pay only for the people who create and change things — you included.',
+    name: 'Single seats',
+    price: 'TBC',
+    unit: 'per read/write person',
+    blurb: 'For each person who creates and changes things — you included.',
     points: [
       'The whole method — nothing held back',
       'Add or remove people any time',
       'One billing day, set the day you join',
-      '10 GB of document storage',
     ],
-    note: 'Tax and card fees included.',
     featured: true,
   },
   {
-    name: 'Lifetime',
-    price: '$350',
-    unit: 'once, plus GST',
-    blurb: 'Pay once. Five read/write seats — you and four others — for good.',
+    name: 'Group bundles',
+    price: 'TBC',
+    unit: 'for a set of read/write seats',
+    blurb: 'Seats for a team, bought together.',
     points: [
-      'Everything in Monthly, with no monthly bill',
-      'Five permanent read/write seats',
-      '10 GB of document storage, for life',
-      'A sixth person onward is $5 a month each',
+      'The whole method — nothing held back',
+      'Lifetime licence models are being considered',
     ],
   },
 ]
@@ -63,7 +60,7 @@ const BILLING = [
   },
   {
     title: 'Adding someone mid-month',
-    body: 'You pay only the part-month up to your next billing day. After that they are on the ordinary $5 a month, in advance.',
+    body: 'You pay only the part-month up to your next billing day. After that they are billed with everyone else, in advance.',
   },
   {
     title: 'Removing someone',
@@ -71,7 +68,7 @@ const BILLING = [
   },
   {
     title: 'Needing more storage',
-    body: 'Every account starts with 10 GB. More is available in 5 GB blocks at $50 each, plus GST, paid once and kept for life.',
+    body: 'Every account will come with document storage, and more will be available if you need it. How much, and at what price, is TBC.',
   },
 ]
 
@@ -87,6 +84,10 @@ const FAQ = [
   {
     q: 'Why is it not on sale yet?',
     a: 'Because we would rather do it properly. PMWISE is becoming a registered company, and its terms are going to a lawyer, before anyone is charged a cent. The payment system is built and tested; it stays switched off until then.',
+  },
+  {
+    q: 'Why are there no prices yet?',
+    a: 'Because we do not yet know what PMWISE costs to run. Every conversation with the AI uses computing power, and nobody has measured how much a real project uses. We will test that first, then set prices we can keep.',
   },
   {
     q: 'Can I work with Barnaby directly?',
@@ -123,7 +124,7 @@ export default function PricingPage() {
 
           <div
             role="note"
-            aria-label="Not on sale yet"
+            aria-label="Prices are TBC"
             className="mx-auto mt-8 flex max-w-[720px] items-start gap-3 rounded-2xl border-[1.5px] border-brand-dark/25 bg-white p-5 text-left"
           >
             <svg aria-hidden="true" viewBox="0 0 24 24" className="mt-0.5 h-6 w-6 flex-none">
@@ -131,9 +132,11 @@ export default function PricingPage() {
               <path d="M12 7v6M12 16.5v.5" strokeWidth="2.2" strokeLinecap="round" className="stroke-brand-dark" />
             </svg>
             <p className="text-[16.5px] leading-[1.5] text-brand-dark">
-              <strong className="font-semibold">Not on sale yet.</strong> These are the prices we
-              intend to charge. Nobody pays anything until PMWISE is a registered company with
-              terms reviewed by a lawyer.
+              <strong className="font-semibold">Prices are TBC.</strong> {NOTE_TEXT}
+              <span className="mt-3 block">
+                Nobody pays anything until PMWISE is a registered company with terms reviewed by a
+                lawyer.
+              </span>
             </p>
           </div>
         </section>
@@ -150,9 +153,9 @@ export default function PricingPage() {
                     : 'border border-brand-dark/15 bg-white'
                 }`}
               >
-                {p.featured && (
+                {p.badge && (
                   <p className="absolute -top-3.5 left-8 rounded-full bg-brand-500 px-3 py-1 font-display text-[12px] font-bold uppercase tracking-[0.06em] text-white">
-                    Most people start here
+                    {p.badge}
                   </p>
                 )}
                 <h2 className={`font-display text-[15px] font-bold uppercase tracking-[0.1em] ${p.featured ? 'text-brand-300' : 'text-brand-700'}`}>
@@ -184,7 +187,7 @@ export default function PricingPage() {
             ))}
           </ul>
           <p className="mt-6 text-center text-[15px] text-brand-dark/75">
-            Prices in Australian dollars. The same method in every plan — you never buy a lighter
+            Prices will be in Australian dollars. The same method in every plan — you never buy a lighter
             version of PMWISE.
           </p>
         </section>
@@ -203,8 +206,8 @@ export default function PricingPage() {
                 Everything, in plain words.
               </h2>
               <p className="mt-5 max-w-[44ch] text-[18px] leading-[1.55] text-brand-dark/75">
-                Your bill is always the number of read/write people times $5. You will know it
-                before it happens.
+                Whatever the prices turn out to be, this is how billing will work. You will know
+                your bill before it happens.
               </p>
             </div>
             <dl className="grid gap-4 sm:grid-cols-2">
