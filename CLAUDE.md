@@ -59,6 +59,17 @@ creative writer; his idiom is deliberate, not a draft waiting to be tidied.
   sessions on 23–24 Sep. It is due to be redone with him, page by page. Do not treat it as
   his voice or imitate it.
 
+## Security and terms pages are plain language — binding from 4 December 2026
+
+> *"I don't want impenetrable cyber/legal babble where we can."* — Barnaby, 4 Dec 2026
+
+He pointed at this as the standard: *"PMWise doesn't hold whole documents… For each quote or invoice
+it keeps four things: the supplier, the figure, the date, and the plan item it's against. No bank
+details and no card numbers… A leak would show who was paid what for what — embarrassing, but not
+usable for fraud."* Say what is kept, what isn't, and what a leak would mean, in everyday words.
+Every claim must be true of `pmwise-app` today (where data sits, who processes it). Never claim
+"hosted exclusively in Australia" or compliance with US, GDPR or UK law until it is checked and true.
+
 ## Voice & messaging
 
 - **Tagline (organising idea)** — **"Enterprise capable, individual
