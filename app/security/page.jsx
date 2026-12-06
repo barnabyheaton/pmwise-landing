@@ -161,8 +161,9 @@ export default function Security() {
         {/* ============ WHAT WE KEEP ============ */}
         {/* Barnaby, 4 Dec 2026: plain language, "not impenetrable cyber/legal babble". Session's words,
             which he picked out as the standard; his to rewrite. Accurate against pmwise-app's 0134 money
-            record (supplier, amount, date, plan item). Card numbers: refused at source from the slice
-            after 0173. Don't publish to main before that slice is built. */}
+            record (supplier, amount, date, plan item). Second paragraph: his "Use it as written", 6 Dec,
+            backed by pmwise-app slices 5–7 (walked 4–6 Dec). ⚠️ Publish to main ONLY with production
+            catch-up 10: app.pmwise.ai doesn't refuse card numbers or banned items until that promote. */}
         <section aria-labelledby="keep-h" className="mx-auto max-w-[900px] px-6 pb-6 pt-[72px]">
           <div className="rounded-[22px] border border-brand-dark/10 bg-white p-10">
             <h2 id="keep-h" className="mb-3.5 font-display text-[clamp(24px,3vw,30px)] font-bold tracking-tight text-brand-dark">
@@ -174,6 +175,12 @@ export default function Security() {
               it&rsquo;s against. No bank details and no card numbers. The document itself stays in its
               file, locked with your own key. So if our database ever leaked, it would show who was paid
               what, for what. Embarrassing, but no use to a fraudster.
+            </p>
+            <p className="mt-4 text-[17px] leading-[1.6] text-brand-dark/80 [text-wrap:pretty]">
+              And some things PMWise won&rsquo;t keep at all: card numbers, tax file numbers, Medicare
+              numbers, passports and licences, passwords, health records and police checks. If PMWise is
+              sure one is in a document, the document is refused. A box won&rsquo;t save with a card, tax
+              file or Medicare number typed in.
             </p>
           </div>
         </section>
