@@ -22,7 +22,7 @@ export const FOUNDER_MAILTO =
 // month placeholder plan. ⚠️ FOR A BRANCH PREVIEW ONLY, NEVER MERGED AS IS: the site says nobody is
 // charged until PMWISE is a registered company, and a payment here makes no PMWise account (the
 // pay-first build is not done). Merging this is a decision for him, after that build.
-export const GET_PMWISE_URL = 'STRIPE_PAYMENT_LINK'
+export const GET_PMWISE_URL = 'https://buy.stripe.com/5kQaEXcMLg1u5Xy3Ck7AI02'
 
 export default function SiteHeader({ current }) {
   return (
