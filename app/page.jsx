@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import SiteHeader, { FOUNDER_MAILTO } from './_components/SiteHeader'
+import SiteHeader, { FOUNDER_MAILTO, GET_PMWISE_URL } from './_components/SiteHeader'
 import SiteFooter from './_components/SiteFooter'
 import ProductGlimpse from './_components/ProductGlimpse'
 
@@ -395,12 +395,22 @@ export default function Home() {
               We are still building, and early conversations shape what comes next. Tell us about
               your project.
             </p>
-            <a
-              href={FOUNDER_MAILTO}
-              className="inline-flex min-h-[56px] items-center whitespace-nowrap rounded-full bg-brand-500 px-9 font-display text-[18px] font-bold text-white shadow-md transition hover:bg-brand-600"
-            >
-              Talk to Barnaby
-            </a>
+            {/* Get PMWise (mock-up, see SiteHeader): white on brand-500 4.53:1 at 18px bold (large text).
+                Talk to Barnaby: white outline and text on the dark panel 14.7:1. */}
+            <div className="flex flex-wrap justify-center gap-4">
+              <a
+                href={GET_PMWISE_URL}
+                className="inline-flex min-h-[56px] items-center whitespace-nowrap rounded-full bg-brand-500 px-9 font-display text-[18px] font-bold text-white shadow-md transition hover:bg-brand-600"
+              >
+                Get PMWise
+              </a>
+              <a
+                href={FOUNDER_MAILTO}
+                className="inline-flex min-h-[56px] items-center whitespace-nowrap rounded-full border-2 border-white px-9 font-display text-[18px] font-bold text-white transition hover:bg-white/10"
+              >
+                Talk to Barnaby
+              </a>
+            </div>
           </div>
         </section>
       </main>

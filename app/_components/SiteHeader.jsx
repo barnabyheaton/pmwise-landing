@@ -17,6 +17,13 @@ const NAV = [
 export const FOUNDER_MAILTO =
   'mailto:info@pmwise.ai?subject=Early%20access%20%E2%80%94%20PMWise'
 
+// ⚑ GET PMWISE — a MOCK-UP for the 21 Dec 2026 recording (his ask: *"mock up a 'Get PMWise' button
+// to start the flow, then it will go to Stripe"*). It opens Stripe's payment page for the $20 a
+// month placeholder plan. ⚠️ FOR A BRANCH PREVIEW ONLY, NEVER MERGED AS IS: the site says nobody is
+// charged until PMWISE is a registered company, and a payment here makes no PMWise account (the
+// pay-first build is not done). Merging this is a decision for him, after that build.
+export const GET_PMWISE_URL = 'STRIPE_PAYMENT_LINK'
+
 export default function SiteHeader({ current }) {
   return (
     <>
@@ -57,11 +64,13 @@ export default function SiteHeader({ current }) {
             >
               Pricing
             </Link>
+            {/* The mock-up's Get PMWise takes Talk to Barnaby's place here (the header had no room for
+                both at 1280 px); the hero's Ask for early access and the closing panel's Talk to Barnaby still open an email to him. */}
             <a
-              href={FOUNDER_MAILTO}
+              href={GET_PMWISE_URL}
               className="ml-1 inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full bg-brand-700 px-[18px] font-display text-[15px] font-semibold text-white transition-colors hover:bg-brand-800"
             >
-              Talk to Barnaby
+              Get PMWise
             </a>
           </nav>
         </div>
