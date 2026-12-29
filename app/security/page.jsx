@@ -43,9 +43,9 @@ const PLATFORM_ITEMS = [
   ['Automated checks on the software we depend on', 'Live'],
   ['Secret and configuration scanning', 'In design'],
   ['A written incident-response plan and responsible-disclosure programme', 'Planned'],
-  // 29 Dec 2026: the session's words, his yes (his choice C). 'Ready' until signing out is promoted to
-  // production; then 'Live'.
-  ['PMWISE signs you out after 15 minutes without activity, and after 12 hours regardless', 'Ready'],
+  // 29 Dec 2026: the session's words, his yes (his choice C). 'Live' with production catch-up 10:
+  // merge to main only once that build is promoted on app.pmwise.ai.
+  ['PMWISE signs you out after 15 minutes without activity, and after 12 hours regardless', 'Live'],
   ['Multi-factor sign-in — a password signs you in and a reset comes only by emailed link; we chose simplicity here and will revisit it for enterprise clients', 'Not planned'],
 ]
 
@@ -128,7 +128,7 @@ export default function Security() {
               </p>
             </div>
             <div className="on-dark rounded-[20px] bg-brand-dark p-8">
-              <div className="mb-3.5 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-400">
+              <div className="mb-3.5 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-300">
                 Protecting the platform
               </div>
               <p className="text-[16.5px] leading-[1.55] text-white/90">
@@ -159,6 +159,33 @@ export default function Security() {
             Protecting the platform
           </h2>
           <Checklist items={PLATFORM_ITEMS} />
+        </section>
+
+        {/* ============ WHAT WE KEEP ============ */}
+        {/* Barnaby, 4 Dec 2026: plain language, "not impenetrable cyber/legal babble". Session's words,
+            which he picked out as the standard; his to rewrite. Accurate against pmwise-app's 0134 money
+            record (supplier, amount, date, plan item). Second paragraph: his "Use it as written", 6 Dec,
+            backed by pmwise-app slices 5–7 (walked 4–6 Dec). ⚠️ Publish to main ONLY with production
+            catch-up 10: app.pmwise.ai doesn't refuse card numbers or banned items until that promote. */}
+        <section aria-labelledby="keep-h" className="mx-auto max-w-[900px] px-6 pb-6 pt-[72px]">
+          <div className="rounded-[22px] border border-brand-dark/10 bg-white p-10">
+            <h2 id="keep-h" className="mb-3.5 font-display text-[clamp(24px,3vw,30px)] font-bold tracking-tight text-brand-dark">
+              What PMWise keeps from your quotes and invoices
+            </h2>
+            <p className="text-[17px] leading-[1.6] text-brand-dark/80 [text-wrap:pretty]">
+              PMWise isn&rsquo;t a copy of your accounts. When it reads a quote or an invoice it keeps
+              four things: who it&rsquo;s from, the amount, the date, and the part of your plan
+              it&rsquo;s against. No bank details and no card numbers. The document itself stays in its
+              file, locked with your own key. So if our database ever leaked, it would show who was paid
+              what, for what. Embarrassing, but no use to a fraudster.
+            </p>
+            <p className="mt-4 text-[17px] leading-[1.6] text-brand-dark/80 [text-wrap:pretty]">
+              And some things PMWise won&rsquo;t keep at all: card numbers, tax file numbers, Medicare
+              numbers, passports and licences, passwords, health records and police checks. If PMWise is
+              sure one is in a document, the document is refused. A box won&rsquo;t save with a card, tax
+              file or Medicare number typed in.
+            </p>
+          </div>
         </section>
 
         {/* ============ CONTINUOUS ============ */}
@@ -242,7 +269,7 @@ export default function Security() {
             <h2 className="mx-auto mb-5 max-w-[22ch] font-display text-[clamp(30px,4.5vw,48px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-white [text-wrap:balance]">
               Questions about how we handle your data?
             </h2>
-            <p className="mx-auto mb-8 max-w-[44ch] text-[clamp(17px,1.8vw,20px)] leading-[1.5] text-white/90 [text-wrap:pretty]">
+            <p className="mx-auto mb-8 max-w-[44ch] text-[clamp(17px,1.8vw,20px)] leading-[1.5] text-white [text-wrap:pretty]">
               Enterprise buyer or curious individual — ask us anything. We&rsquo;d rather you know
               before you sign up.
             </p>
