@@ -43,9 +43,9 @@ const PLATFORM_ITEMS = [
   ['Automated checks on the software we depend on', 'Live'],
   ['Secret and configuration scanning', 'In design'],
   ['A written incident-response plan and responsible-disclosure programme', 'Planned'],
-  // 29 Dec 2026: the session's words, his yes (his choice C). 'Ready' until signing out is promoted to
-  // production; then 'Live'.
-  ['PMWISE signs you out after 15 minutes without activity, and after 12 hours regardless', 'Ready'],
+  // 29 Dec 2026: the session's words, his yes (his choice C). 'Live' with production catch-up 10:
+  // merge to main only once that build is promoted on app.pmwise.ai.
+  ['PMWISE signs you out after 15 minutes without activity, and after 12 hours regardless', 'Live'],
   ['Multi-factor sign-in — a password signs you in and a reset comes only by emailed link; we chose simplicity here and will revisit it for enterprise clients', 'Not planned'],
 ]
 
