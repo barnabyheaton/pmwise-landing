@@ -6,6 +6,7 @@ export const metadata = {
 }
 
 // Every word a visitor reads on this page is Barnaby's (25–26 Sep 2026), typos aside.
+// GKB became Define, Plan, Solve on 31 Dec 2026, his word: *"GKB is really now a working title that has been superceded"*.
 // Do not smooth, split or "improve" it — see CLAUDE.md, "Website copy is Barnaby's words".
 
 export default function AboutPage() {
@@ -19,8 +20,8 @@ export default function AboutPage() {
           <h1 className="sr-only">About</h1>
 
           <p className="font-display text-[clamp(26px,3.4vw,38px)] font-semibold leading-[1.25] tracking-[-0.015em] [text-wrap:pretty]">
-            GKB is the method I would have used and PMWise is the tool I wished I had, if people
-            had ever stopped to ask a PM how to best run a project, but for 20 years no one has.
+            Define, Plan, Solve is the method I would have used and PMWise is the tool I wished I
+            had, if people had ever stopped to ask a PM how to best run a project, but for 20 years no one has.
           </p>
 
           {/* Section 2 — Barnaby's words, 26 Sep 2026. Typos only fixed ("teh", "of the rails",
@@ -50,7 +51,7 @@ export default function AboutPage() {
               less than clear, stakeholders were misunderstood and boundaries were non-existent.
             </p>
             <p>But still the client expected me, the new guy to fix it.</p>
-            <p>PMWise and GKB is how I fix it.</p>
+            <p>PMWise and Define, Plan, Solve is how I fix it.</p>
           </div>
 
           {/* Section 3 — Barnaby's words, 26 Sep 2026. Typos fixed; second "The issue is" cut
@@ -70,12 +71,12 @@ export default function AboutPage() {
               partner 2&rsquo;s, and the TV cameras eat it up.
             </p>
             <p>
-              GKB does many things different to traditional project frameworks, but the first thing
+              Define, Plan, Solve does many things different to traditional project frameworks, but the first thing
               it does is it properly and fully describes the whys and the whats of the project
               BEFORE it talks about the how longs and the how muchs.
             </p>
             <p>
-              With GKB and PMWise the couple explore and describe their dream home (or any other
+              With Define, Plan, Solve and PMWise the couple explore and describe their dream home (or any other
               project) which defines what is in and what is not (very important), why they are doing
               what they are doing, what level of quality they need to achieve, who will need to be a
               part of the team, what are the things that could and possibly will go wrong and how to
@@ -138,7 +139,7 @@ export default function AboutPage() {
           {/* Section 6 — Barnaby's words, 26 Sep 2026. Comma added before the address. */}
           <hr className="my-14 border-brand-dark/15" />
           <p className="text-[20px] leading-[1.65] text-brand-dark/85">
-            If you would like to talk to me about how to apply GKB or join PMWise when it is ready,{' '}
+            If you would like to talk to me about how to apply Define, Plan, Solve or join PMWise when it is ready,{' '}
             <a
               href="mailto:barnaby@pmwise.ai?subject=About%20PMWise"
               className="font-semibold text-brand-700 underline underline-offset-[3px] hover:text-brand-800"
