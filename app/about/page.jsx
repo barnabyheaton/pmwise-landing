@@ -96,20 +96,22 @@ export default function AboutPage() {
           </div>
 
           {/* Section 5 — Barnaby's words, 26 Sep 2026. Commas added around the "Problem to
-              Plan" clause so it parses. The "how it's built" link waits for that page to exist. */}
+              Plan" clause so it parses. Brought up to date 31 Dec 2026: the alpha sentence is his,
+              "is built. So is" and "We were" are a session's. The "how it's built" link waits for that page to exist. */}
           <hr className="my-14 border-brand-dark/15" />
           <h2 className="mb-6 font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tracking-[-0.02em]">
             Where are we?
           </h2>
           <div className="space-y-6 text-[20px] leading-[1.65] text-brand-dark/85">
             <p>
-              The first half, &ldquo;Problem to Plan&rdquo;, where we convert a nagging problem into
-              a fully fleshed out plan, is built. We are currently working on the client management
-              and application administration piece, hoping to be finished shortly (thanks to Opus
-              5.5). The last piece will be delivering the plan which we call &ldquo;Do, Doing,
-              Done&rdquo; or &ldquo;Do to Done&rdquo;.
+              The first half, Define and Plan, where we convert a nagging problem into a fully
+              fleshed out plan, is built. So is the last piece, Solve, delivering the plan, which we
+              call &ldquo;Do, Doing, Done&rdquo; or &ldquo;Do to Done&rdquo;.
             </p>
-            <p>We&rsquo;re hoping to be done by Christmas(!)</p>
+            <p>
+              We were hoping to be done by Christmas(!) We will have our first alpha in January 2027,
+              so we&rsquo;re pretty close to the original plan.
+            </p>
           </div>
 
           {/* Track record — Barnaby's words, 28 Sep 2026. "and" before "justice" and the
