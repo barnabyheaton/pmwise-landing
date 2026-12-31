@@ -68,52 +68,20 @@ export default function AboutPage() {
             </p>
           </div>
 
-          {/* Section 5 — Barnaby's words, 26 Sep 2026. Commas added around the "Problem to
-              Plan" clause so it parses. Brought up to date 31 Dec 2026: from "We were hoping" on is his,
-              word for word; "is built. So is" is a session's. The "how it's built" link waits for that page to exist. */}
+          {/* Section 5 — Barnaby's words, 31 Dec 2026, word for word. The "how it's built" link waits for that page to exist. */}
           <hr className="my-14 border-brand-dark/15" />
           <h2 className="mb-6 font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tracking-[-0.02em]">
             Where are we?
           </h2>
           <div className="space-y-6 text-[20px] leading-[1.65] text-brand-dark/85">
-            <p>
-              The first half, Define and Plan, where we convert a nagging problem into a fully
-              fleshed out plan, is built. So is the last piece, Solve, delivering the plan, which we
-              call &ldquo;Do, Doing, Done&rdquo; or &ldquo;Do to Done&rdquo;.
-            </p>
-            <p>
-              We were hoping to be done by Christmas(!)
-            </p>
-            <p>
-              We finished the development of PMWise in late December 2026. We will be starting alpha
-              testing in January 2027.
-            </p>
+            <p>We started building in February 2026.</p>
+            <p>We hoped to be finished by Christmas 2026(!).</p>
+            <p>We finished the development of PMWise in late December 2026.</p>
+            <p>We will be starting alpha testing in January 2027.</p>
+            <p>We hope to be commercially available by mid-2027.</p>
           </div>
 
-          {/* Track record — Barnaby's words, 28 Sep 2026. "and" before "justice" and the
-              "cybersecurity" typo are the only changes. No names, by his instruction. */}
-          <hr className="my-14 border-brand-dark/15" />
-          <ul className="list-none space-y-4 border-l-[5px] border-brand-700 pl-6 text-[19px] leading-[1.6] text-brand-dark/85">
-            <li>Professional and award winning ICT project manager of 20 years standing.</li>
-            <li>
-              Worked across all three layers of government (local, state and federal), public and
-              private sector, vendor and client, with roles in banking, mining, education, energy,
-              health and justice.
-            </li>
-            <li>
-              Exposure to full stack digital transformations covering networks, infrastructure,
-              client facing fleets, IaaS, SaaS and cybersecurity.
-            </li>
-            <li>
-              Strategic, tactical and operational views, including governance, contract and
-              procurement, service delivery, finance, quality assurance and benefit realisation.
-            </li>
-            <li>
-              Currently exploring the use of AI to resolve many long standing issues in project
-              delivery.
-            </li>
-          </ul>
-
+          {/* Track record removed at his instruction, 31 Dec 2026. */}
           {/* Section 6 — Barnaby's words, 26 Sep 2026. Comma added before the address. */}
           <hr className="my-14 border-brand-dark/15" />
           <p className="text-[20px] leading-[1.65] text-brand-dark/85">
