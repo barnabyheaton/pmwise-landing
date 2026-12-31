@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:02.730 --> 00:00:04.760
+Hello, my name's Barnaby Heaton.
+
+00:00:05.408 --> 00:00:06.598
+I'm a project manager.
+
+00:00:06.598 --> 00:00:08.957
+I've been a project manager for about 20 years.
+
+00:00:09.538 --> 00:00:13.527
+It's something that I really enjoy doing and I think I'm at least a little
+
+00:00:13.527 --> 00:00:14.358
+bit good at.
+
+00:00:14.980 --> 00:00:19.660
+Over the years, I have worked with a lot of tools to try and help me do my
+
+00:00:19.660 --> 00:00:26.130
+job. And for the most part, I've found they've been pretty lacking, mostly
+
+00:00:26.130 --> 00:00:28.220
+just glorified spreadsheets, if I'm honest.
+
+00:00:28.838 --> 00:00:34.417
+Recently, I had a new problem to solve, and a friend of mine introduced me
+
+00:00:34.417 --> 00:00:36.667
+to some AI tools that he'd been using.
+
+00:00:36.667 --> 00:00:40.047
+And I thought, maybe that could do the job.
+
+00:00:40.640 --> 00:00:43.640
+It was only a small part of the problem, a small part of the project
+
+00:00:43.640 --> 00:00:45.430
+management journey that people go on.
+
+00:00:46.520 --> 00:00:52.310
+But here we are 10 months later and I think I've done the whole journey.
+
+00:00:53.690 --> 00:00:55.042
+And that's PMWise.
+
+00:00:55.627 --> 00:00:58.118
+It's a tool that uses
+
+00:00:58.978 --> 00:01:02.728
+all of the things that I think I've learned over the years, all of the best
+
+00:01:02.728 --> 00:01:04.097
+practices I've seen,
+
+00:01:05.373 --> 00:01:09.442
+all of the pitfalls I've seen people fall into and I’ve fallen into myself.
+
+00:01:10.532 --> 00:01:16.062
+And it takes a blank piece of paper, it lays it all out, and it asks the
+
+00:01:16.062 --> 00:01:21.483
+question, if you had to build a project management tool in the age of AI,
+
+00:01:21.933 --> 00:01:23.103
+what would it look like?
+
+00:01:24.300 --> 00:01:27.530
+I think what we've built is pretty amazing.
+
+00:01:28.403 --> 00:01:33.803
+It's pretty close to the thing, if not better, than the thing I had in my
+
+00:01:33.803 --> 00:01:34.572
+mind
+
+00:01:35.543 --> 00:01:40.632
+when it first occurred to me that you could build an end-to-end project
+
+00:01:40.632 --> 00:01:41.642
+management tool.
+
+00:01:43.692 --> 00:01:48.773
+What I hope it is, is something that anybody can use.
+
+00:01:49.435 --> 00:01:51.915
+To me, project management is
+
+00:01:52.548 --> 00:01:54.028
+a common sense approach.
+
+00:01:54.028 --> 00:01:55.607
+It's something that,
+
+00:01:56.618 --> 00:01:59.917
+when I first learned about it, it just made perfect sense to me.
+
+00:02:00.613 --> 00:02:03.712
+But it does get buried in a lot of babble.
+
+00:02:03.903 --> 00:02:10.882
+It does get caught up in a lot of methodologies and schools and language
+
+00:02:10.882 --> 00:02:17.543
+and certification that I think gets in the way of people getting things
+
+00:02:17.543 --> 00:02:18.092
+done.
+
+00:02:19.870 --> 00:02:24.100
+The statistics say that, regardless of the scale and complexity, the
+
+00:02:24.100 --> 00:02:26.380
+projects that people start,
+
+00:02:27.765 --> 00:02:30.145
+roughly 70% of them are going to fail.
+
+00:02:30.795 --> 00:02:33.385
+They'll fail because they took too long.
+
+00:02:34.175 --> 00:02:36.315
+They'll fail because they cost too much.
+
+00:02:36.795 --> 00:02:39.705
+They'll fail because they didn't do the thing that they were supposed to
+
+00:02:39.705 --> 00:02:40.425
+do,
+
+00:02:41.405 --> 00:02:45.565
+or they'll fail because once they're built, people don't use them.
+
+00:02:46.280 --> 00:02:49.930
+And when you expand that out to the whole world, that's trillions and
+
+00:02:49.930 --> 00:02:51.840
+trillions of dollars that are being lost.
+
+00:02:52.482 --> 00:02:57.822
+On the other side, we have the promise of project management, which says it
+
+00:02:57.822 --> 00:02:59.643
+can solve all of these problems,
+
+00:03:00.562 --> 00:03:06.123
+but then it gets lost in all of this language and this interminable stuff
+
+00:03:06.123 --> 00:03:07.722
+that people can't get through.
+
+00:03:08.930 --> 00:03:13.810
+What I hope I have built with PMWise is something that cuts through that.
+
+00:03:14.450 --> 00:03:20.140
+So it doesn't matter whether you're just an individual trying to resolve a
+
+00:03:20.140 --> 00:03:25.020
+complex life issue that's going on for you and you just need a bit of help
+
+00:03:25.370 --> 00:03:27.060
+to shape it up and organise it,
+
+00:03:27.630 --> 00:03:32.220
+or whether you're a professional project manager who just wants to try a
+
+00:03:32.220 --> 00:03:34.620
+tool, project management tool,
+
+00:03:35.330 --> 00:03:37.430
+that was written by a project manager.
+
+00:03:38.165 --> 00:03:40.895
+I'm not a coder by any stretch of the imagination.
+
+00:03:41.305 --> 00:03:50.205
+I've used AI tools to help me design and to build and to architect this
+
+00:03:50.205 --> 00:03:50.885
+tool.
+
+00:03:51.587 --> 00:03:55.317
+I find some of the results it comes back with amazing.
+
+00:03:55.997 --> 00:03:57.928
+And this is because
+
+00:03:58.523 --> 00:03:59.783
+we have given it
+
+00:04:00.582 --> 00:04:07.003
+a structure and a set of rules and a way to solve this problem.
+
+00:04:07.803 --> 00:04:11.702
+And it pulls in its own large language model
+
+00:04:12.493 --> 00:04:13.493
+insights,
+
+00:04:14.562 --> 00:04:16.892
+to help flesh that out.
+
+00:04:17.878 --> 00:04:23.378
+What it means is we've been able to build a tool that isn't built for a
+
+00:04:23.378 --> 00:04:26.868
+specific context. It's not a building project management tool.
+
+00:04:26.868 --> 00:04:29.308
+It's not a software project management tool.
+
+00:04:29.308 --> 00:04:30.767
+It's a project management tool.
+
+00:04:31.305 --> 00:04:33.675
+The context of your project doesn't matter.
+
+00:04:34.025 --> 00:04:35.945
+The scale of your project doesn't matter.
+
+00:04:36.625 --> 00:04:39.635
+The complexity, the risk, doesn't matter.
+
+00:04:40.283 --> 00:04:41.683
+The process is the same.
+
+00:04:42.327 --> 00:04:48.348
+What I hope is that people find PMWise intuitive,
+
+00:04:48.990 --> 00:04:53.740
+straightforward, that the language is clear, that the process is clear.
+
+00:04:54.372 --> 00:04:59.973
+And at the end of the day, you get to a place that you can deliver the
+
+00:04:59.973 --> 00:05:02.202
+change that you want to see.
+

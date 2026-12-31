@@ -90,7 +90,7 @@ export default function Philosophy() {
           <p className="text-[clamp(22px,2.8vw,32px)] leading-[1.35] tracking-[-0.01em] text-brand-dark [text-wrap:pretty]">
             There is no formula for moral and ethical behaviour, no blueprint for informed insight, no recipe for judgement and taste. Spreadsheets don&rsquo;t understand <em className="italic text-brand-700">why</em>. PMWISE was built on the why, and treats every project process as its servant.
           </p>
-          <p className="mt-7 text-[19px] leading-[1.6] text-brand-dark/60 [text-wrap:pretty]">
+          <p className="mt-7 text-[19px] leading-[1.6] text-brand-dark/75 [text-wrap:pretty]">
             That&rsquo;s why PMWISE is categorically different from every tool that came before it. It isn&rsquo;t a calculator with another column — it&rsquo;s a motivated, highly-trained and deeply knowledgeable collaborator, helping you achieve your outcomes in the best way possible.
           </p>
         </section>
@@ -136,7 +136,7 @@ export default function Philosophy() {
                 <p className="mt-[18px] text-[13px] italic leading-[1.5] text-brand-800">Dawson et al., Data61 CSIRO, 2019 — adopted by PMWISE as binding.</p>
               </div>
               <div className="on-dark rounded-[20px] bg-brand-dark p-8">
-                <div className="mb-1.5 font-display text-[13px] font-bold uppercase tracking-[0.08em] text-brand-400">PMWISE&rsquo;s own extensions</div>
+                <div className="mb-1.5 font-display text-[13px] font-bold uppercase tracking-[0.08em] text-brand-300">PMWISE&rsquo;s own extensions</div>
                 <h3 className="mb-5 font-display text-[21px] font-bold tracking-tight text-white">Five more, for the stakes of project work</h3>
                 {EXTENSIONS.map((p) => <PrincipleRow key={p[0]} p={p} dark={true} />)}
               </div>
@@ -171,7 +171,7 @@ export default function Philosophy() {
           <div className="on-dark relative overflow-hidden rounded-[28px] bg-brand-dark p-[clamp(40px,6vw,72px)]">
             <div aria-hidden="true" className="absolute bottom-[-120px] right-[-120px] h-[380px] w-[380px] rounded-full" style={{ border: '1px solid rgba(255,143,163,0.14)' }} />
             <div aria-hidden="true" className="absolute bottom-[-60px] right-[-60px] h-[260px] w-[260px] rounded-full" style={{ border: '1px solid rgba(255,143,163,0.12)' }} />
-            <p className="relative mb-5 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-400">The through-line</p>
+            <p className="relative mb-5 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-300">The through-line</p>
             <p className="relative mb-6 font-display text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] tracking-[-0.02em] text-white [text-wrap:balance]">
               A smaller true claim over a bigger false one.
             </p>
@@ -190,7 +190,7 @@ export default function Philosophy() {
             <h2 className="mx-auto mb-5 max-w-[22ch] font-display text-[clamp(30px,4.5vw,48px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-white [text-wrap:balance]">
               Curious how a tool with a conscience actually works?
             </h2>
-            <p className="mx-auto mb-8 max-w-[44ch] text-[clamp(17px,1.8vw,20px)] leading-[1.5] text-white/90 [text-wrap:pretty]">
+            <p className="mx-auto mb-8 max-w-[44ch] text-[clamp(17px,1.8vw,20px)] leading-[1.5] text-white [text-wrap:pretty]">
               We&rsquo;d love to show you. Reach out and we&rsquo;ll walk you through what&rsquo;s under the hood.
             </p>
             <a

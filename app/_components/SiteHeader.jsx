@@ -6,6 +6,8 @@ import pmwiseIcon from '../pmwise_icon_color.png'
 // at the foot of the page.
 const NAV = [
   { href: '/#how-it-works', label: 'How it works' },
+  // His 30 Dec 2026: a sampler of what RAY can do, on the website. The label is a session's.
+  { href: '/ray', label: 'RAY' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/security', label: 'Security' },

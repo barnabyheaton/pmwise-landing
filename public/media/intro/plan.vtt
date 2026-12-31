@@ -1,0 +1,374 @@
+WEBVTT
+
+00:00:02.637 --> 00:00:05.621
+Next we move to Plan, the middle box.
+
+00:00:06.242 --> 00:00:08.962
+In plan, we use
+
+00:00:09.762 --> 00:00:13.383
+some of the thinking from what are described as the waterfall
+
+00:00:13.573 --> 00:00:14.753
+methodologies,
+
+00:00:15.512 --> 00:00:16.223
+and...
+
+00:00:17.323 --> 00:00:22.392
+waterfall methodologies are about structure, are about
+
+00:00:24.953 --> 00:00:31.292
+making sure you do all of certain pieces before you move to another step,
+
+00:00:32.602 --> 00:00:33.322
+so
+
+00:00:33.993 --> 00:00:35.165
+the first thing we do is
+
+00:00:35.165 --> 00:00:39.555
+we think about how we're going to move from point A to point B.
+
+00:00:40.895 --> 00:00:41.875
+And we do that
+
+00:00:42.490 --> 00:00:48.440
+in a document called a Project Brief, where we start to talk about some of
+
+00:00:48.440 --> 00:00:51.090
+the pieces that sit around this idea.
+
+00:00:51.090 --> 00:00:51.870
+Some of the...
+
+00:00:52.870 --> 00:00:55.660
+the constraints, some of the people, some of the
+
+00:00:56.890 --> 00:00:59.220
+resources you have available to you.
+
+00:00:59.650 --> 00:01:02.915
+And it's at this point that
+
+00:01:02.915 --> 00:01:04.825
+you can give PMWise not
+
+00:01:05.615 --> 00:01:10.325
+just typed information, but you can give it
+
+00:01:11.175 --> 00:01:13.345
+design documents, you can give it
+
+00:01:14.265 --> 00:01:21.505
+plans you have, sketches, anything that gives more context to the PMWise AI
+
+00:01:21.505 --> 00:01:28.885
+engine to help you come up with a set of steps and a set of activities to
+
+00:01:28.885 --> 00:01:31.175
+get from where you are to where you want to be.
+
+00:01:31.835 --> 00:01:32.925
+Once we have that
+
+00:01:33.875 --> 00:01:39.255
+completely fleshed out as much as possible context of where you are, where
+
+00:01:39.255 --> 00:01:42.655
+you want to go, then we can start to move into
+
+00:01:43.635 --> 00:01:47.005
+the waterfall methodology which we use in the middle piece in the planning
+
+00:01:47.005 --> 00:01:47.695
+part
+
+00:01:47.695 --> 00:01:49.475
+of our process.
+
+00:01:50.090 --> 00:01:54.410
+So then we move into things like what are the bits that you need to do?
+
+00:01:54.580 --> 00:01:58.770
+And you can dig quite deeply down, but we start off with what are the big
+
+00:01:59.040 --> 00:02:02.520
+pieces? We ask how they relate to each other.
+
+00:02:02.590 --> 00:02:05.780
+Can you do B until you finished A?
+
+00:02:06.300 --> 00:02:08.460
+Does C need A and B to be finished?
+
+00:02:08.460 --> 00:02:09.550
+Those sorts of things.
+
+00:02:10.283 --> 00:02:12.562
+We break that down into smaller pieces.
+
+00:02:12.743 --> 00:02:15.123
+What are the building blocks of each of those steps?
+
+00:02:15.363 --> 00:02:17.582
+What are the features that you need it to do?
+
+00:02:18.273 --> 00:02:23.023
+What are the qualities of the thing that you need in order for it to meet
+
+00:02:23.053 --> 00:02:24.153
+your requirements?
+
+00:02:24.775 --> 00:02:28.505
+Then we look at, okay, how do those things
+
+00:02:29.145 --> 00:02:31.639
+integrate with the world around them.
+
+00:02:32.275 --> 00:02:36.175
+And what we're doing there is saying, okay, we've built this amazing thing,
+
+00:02:37.115 --> 00:02:42.575
+but if no one uses it, if it doesn't hook up to the systems around it,
+
+00:02:43.785 --> 00:02:45.115
+it's next to useless.
+
+00:02:45.115 --> 00:02:47.145
+It's wasted time. It's wasted energy.
+
+00:02:47.752 --> 00:02:50.842
+We also look at what the thing isn't.
+
+00:02:51.832 --> 00:02:54.273
+And from personal experience, this is a big one.
+
+00:02:54.273 --> 00:02:57.192
+This is a big gap, even in the most
+
+00:02:58.454 --> 00:03:00.273
+well-managed projects sometimes.
+
+00:03:01.273 --> 00:03:02.232
+The people
+
+00:03:02.890 --> 00:03:04.350
+don't know where their boundaries are.
+
+00:03:04.350 --> 00:03:07.780
+They don't know the frame within which their work sits.
+
+00:03:09.190 --> 00:03:14.460
+And the problem that creates is different people think things are in when
+
+00:03:14.460 --> 00:03:15.660
+they're actually out.
+
+00:03:16.860 --> 00:03:23.450
+So in many ways, it is equally as important to define what a thing is not
+
+00:03:24.150 --> 00:03:26.740
+as to define what it is.
+
+00:03:28.260 --> 00:03:30.870
+And by the time we get to this part of the plan, which is probably about
+
+00:03:30.870 --> 00:03:36.590
+halfway through, we now have a really clear picture of what it is that we
+
+00:03:36.590 --> 00:03:40.860
+wanted to do. And we may even have a bit of an idea of the order in which
+
+00:03:40.860 --> 00:03:41.720
+we want to do it.
+
+00:03:43.750 --> 00:03:47.240
+It's only at this point that we then start talking about how much this
+
+00:03:47.240 --> 00:03:50.220
+might cost and how long it might take.
+
+00:03:51.020 --> 00:03:56.980
+And the reason we do this is because, once again, it's a common and
+
+00:03:56.980 --> 00:03:58.320
+understandable
+
+00:03:58.993 --> 00:04:05.072
+fault in a lot of projects that people start with how long they've got and
+
+00:04:05.072 --> 00:04:10.362
+how much money they've got and then they try and shoehorn everything in to
+
+00:04:10.362 --> 00:04:11.043
+that.
+
+00:04:12.567 --> 00:04:15.788
+What we say is, what is the thing that we need to do?
+
+00:04:16.257 --> 00:04:20.668
+Okay, what will that then cost and how long will that take?
+
+00:04:22.048 --> 00:04:26.317
+If the number that the plan produces is bigger than the number that you
+
+00:04:26.317 --> 00:04:30.237
+have, either in time or cost, then you've got a choice.
+
+00:04:30.777 --> 00:04:33.348
+You either need to have more time,
+
+00:04:34.237 --> 00:04:39.188
+come up with more money or reduce the ambition of the project.
+
+00:04:39.790 --> 00:04:45.200
+And again, this is one of the things that people don't do before they jump
+
+00:04:45.200 --> 00:04:48.350
+all the way over to the right-hand side and start the doing.
+
+00:04:51.420 --> 00:04:54.480
+You can see why that might be a problem.
+
+00:04:55.490 --> 00:04:59.500
+There's plenty of television shows out there about building houses that
+
+00:05:00.410 --> 00:05:06.140
+have many, many seasons based on the tension between those two things.
+
+00:05:06.657 --> 00:05:12.142
+PMWise tries to stop people going down that path by forcing them to figure
+
+00:05:12.142 --> 00:05:16.773
+out what the thing is and what the thing isn't before we talk about how
+
+00:05:16.773 --> 00:05:18.212
+much and how long.
+
+00:05:18.957 --> 00:05:23.108
+Once we've done all of those things, then we pull it all together into a
+
+00:05:23.108 --> 00:05:23.938
+plan
+
+00:05:24.580 --> 00:05:27.260
+that we refer to as the treasure map.
+
+00:05:27.950 --> 00:05:33.320
+Because on the far left hand side, there's the problem statement, there's
+
+00:05:33.320 --> 00:05:40.260
+the issues and rewards, there's the deliverables, which is the big pieces
+
+00:05:40.260 --> 00:05:41.650
+of work that need to happen.
+
+00:05:41.650 --> 00:05:42.570
+There's the
+
+00:05:43.340 --> 00:05:45.720
+components that go into those deliverables.
+
+00:05:46.070 --> 00:05:48.430
+There's the features and their qualities.
+
+00:05:49.290 --> 00:05:52.460
+There's how those pieces integrate with the wider world.
+
+00:05:53.240 --> 00:05:55.310
+There's the resources, there's the time.
+
+00:05:56.523 --> 00:06:00.902
+And then over on the far right is the things it's not, the risks that it
+
+00:06:00.902 --> 00:06:05.312
+creates moving forward and the benefits that it will generate.
+
+00:06:06.902 --> 00:06:08.413
+And this is a single piece of paper.
+
+00:06:08.413 --> 00:06:10.173
+This is the thing
+
+00:06:11.043 --> 00:06:17.902
+that so many major projects want, and I have never seen another product do
+
+00:06:17.902 --> 00:06:24.102
+this, that you can stand back from, and you can put it up on the wall, or
+
+00:06:24.102 --> 00:06:25.773
+you can put it up on the big screen.
+
+00:06:26.362 --> 00:06:29.913
+And you can move in and out and zoom in and out, and you can click on
+
+00:06:29.913 --> 00:06:32.543
+pieces and you can see how they all tie together.
+
+00:06:33.702 --> 00:06:38.223
+And I'm personally pretty chuffed with it because I think it's pretty
+
+00:06:38.223 --> 00:06:38.803
+amazing.
+
+00:06:40.003 --> 00:06:41.362
+But it's also the treasure map.
+
+00:06:41.362 --> 00:06:42.723
+It shows you...
+
+00:06:43.612 --> 00:06:46.283
+You know, X marks the spot, this is where we want to get to.
+
+00:06:51.462 --> 00:06:52.913
+That's the plan piece.
+
+00:06:53.933 --> 00:06:58.892
+Now, in a purely waterfall world, you would have that complete before you
+
+00:06:58.892 --> 00:07:01.882
+would start off on your adventure.
+
+00:07:02.423 --> 00:07:05.102
+But we don't live in a purely waterfall world.
+
+00:07:05.102 --> 00:07:09.013
+What the reality of projects is, big or small,
+
+00:07:10.152 --> 00:07:16.013
+as I found building PMWise, is once a piece is ready to work on, you start
+
+00:07:16.013 --> 00:07:20.832
+working on it. The plan may still be kind of being finished off over there,
+
+00:07:21.283 --> 00:07:25.382
+but if there's a piece that makes sense for you to start on, you start, you
+
+00:07:25.382 --> 00:07:28.983
+learn lessons from it, you adjust your plan, then you get the next piece
+
+00:07:28.983 --> 00:07:30.452
+ready and you send that through.
+
+00:07:31.283 --> 00:07:35.483
+So once the people have had a look at the plan, they've looked at things
+
+00:07:35.483 --> 00:07:39.962
+like the contingencies that you might want to put in, for time and
+
+00:07:39.962 --> 00:07:43.092
+resources for the things that you don't know are going to happen.
+
+00:07:43.683 --> 00:07:46.832
+And everyone says, yes, this is looking good, or at least enough of it is
+
+00:07:46.832 --> 00:07:48.242
+looking good that we're going to start.
+
+00:07:48.683 --> 00:07:53.372
+Then the plan is agreed, and then we move work over into the final piece on
+
+00:07:53.372 --> 00:07:55.783
+the right-hand side, solve.
+

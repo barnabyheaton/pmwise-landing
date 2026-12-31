@@ -22,6 +22,8 @@ module.exports = {
           100: '#FCC0CF',
           50: '#FEE7ED', // lightest brand tint — surfaces / eyebrows
         },
+        // RAY's stingray only: Barnaby's drawing, 31 Oct 2026. Not a second brand colour.
+        ray: { dark: '#00786F', light: '#00D5BE' },
       },
       // Font tokens wired to next/font CSS variables set in app/layout.jsx.
       fontFamily: {

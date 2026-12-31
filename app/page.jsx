@@ -2,41 +2,40 @@ import Link from 'next/link'
 import SiteHeader, { FOUNDER_MAILTO } from './_components/SiteHeader'
 import SiteFooter from './_components/SiteFooter'
 import ProductGlimpse from './_components/ProductGlimpse'
+import IntroSeries from './_components/IntroSeries'
+import intro from '../content/intro.json'
 
 export const metadata = {
-  title: 'PMWISE.AI — A whole team of trusted advisors, for less than a sushi roll',
+  title: 'PMWISE.AI — A project management tool written by a project manager',
   description:
-    'PMWISE turns 70 years of project management best practice into an AI that takes you from a problem worth solving to a plan worth funding — with your why at the centre.',
+    'PMWISE starts with the problem and pulls it apart, builds a plan that takes you from where you are to where you want to go, and then delivers on that plan.',
 }
 
-// The journey as it is BUILT in pmwise-app, not as it was hoped in August. Keep the status
-// column honest: "Built" means a person can do it in the app today; "Next" means designed and
-// not built. When Do→Done ships, change its status here in the same breath.
+// ⚑ REDONE 31 Dec 2026 (his word on the top of the page: *"this is all out of date as well"*), from what he says in his six videos.
+//   HIS, cut or joined up: the headline and the line under it (videos 1 and 2), steps 2 and 5 below (videos 3 and 5), the video's heading
+//   SESSION'S, his to strike: the pill's *all working today*, step 3's list, "Meet Barnaby"
+//   GONE: the sushi roll (the price isn't settled, and the working one is dearer), *Do → Done is next*, *Black Box*
+// The five steps as they work in pmwise-app today. All five are built, so none carries a badge any more.
 const JOURNEY = [
   {
     title: 'Name the problem',
     body: 'Say what hurts, in your own words. PMWISE helps you pin down where you are and where you would rather be — before anyone mentions money.',
-    status: 'Built',
   },
   {
-    title: 'Find the why',
-    body: 'Choose a way forward and say what it is worth: the benefits you will be able to point to when it is done.',
-    status: 'Built',
+    title: 'Flip it on its head',
+    body: 'We take those issues and say, if this wasn’t here, what would it look like? We talk about that as the reward.',
   },
   {
     title: 'Walk the radars',
-    body: 'Scope, deliverables, quality, risk, resources and time. The Black Box drafts each one from what you have told it — you decide what stays.',
-    status: 'Built',
+    body: 'Deliverables, integrations, exclusions, resources, time and risk. PMWISE makes suggestions from what you have told it — you decide what stays.',
   },
   {
     title: 'One plan, traced',
     body: 'Everything lands in a single plan where every piece traces back to the benefit it serves. Export it to share.',
-    status: 'Built',
   },
   {
-    title: 'From doing to done',
-    body: 'Carry the plan through to the finish, with the why still in view at every step.',
-    status: 'Next',
+    title: 'Get everything to green',
+    body: 'Small steps, each with somebody’s name on it, turning the empty boxes green. Once everything is green, your project is done.',
   },
 ]
 
@@ -79,20 +78,16 @@ export default function Home() {
             <div>
               <p className="mb-6 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-full border border-brand-200 bg-brand-50 px-4 py-2 font-display text-[13.5px] font-semibold tracking-wide text-brand-800">
                 <span className="h-2 w-2 flex-none rounded-full bg-brand-600" aria-hidden="true" />
-                Problem → Plan is working today · Do → Done is next
+                Define → Plan → Solve, all working today
               </p>
 
               <h1 className="max-w-[16ch] font-display text-[clamp(38px,5.6vw,68px)] font-bold leading-[1] tracking-[-0.03em] text-brand-dark [text-wrap:balance]">
-                A whole team of trusted advisors, for less than a sushi roll.
+                A project management tool written by a project manager.
               </h1>
 
               <p className="mt-6 max-w-[44ch] text-[clamp(18px,2vw,22px)] leading-[1.5] text-brand-dark/80 [text-wrap:pretty]">
-                PMWISE turns{' '}
-                <strong className="font-semibold text-brand-dark">
-                  70 years of project management best practice
-                </strong>{' '}
-                into an AI that takes you from a problem worth solving to a plan worth funding —
-                and keeps your <em className="italic">why</em> at the centre the whole way.
+                We start with the problem, and pull that apart. Then we build a plan that takes you from
+                where you are to where you want to go, and then we deliver on that plan.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-3.5">
@@ -116,6 +111,19 @@ export default function Home() {
 
             <ProductGlimpse />
           </div>
+        </section>
+
+        {/* ============ INTRO VIDEO ============
+            His yes, 31 Dec 2026: the first of his six on the homepage. The heading is his, from that video; the eyebrow is a session's. */}
+        <section aria-labelledby="intro-h" className="mx-auto max-w-[1120px] px-4 pb-[88px] pt-6 sm:px-6">
+          <p className="mb-3.5 font-display text-sm font-semibold uppercase tracking-[0.1em] text-brand-700">Meet Barnaby</p>
+          <h2
+            id="intro-h"
+            className="max-w-[24ch] font-display text-[clamp(28px,3.8vw,42px)] font-bold leading-[1.08] tracking-[-0.02em] text-brand-dark [text-wrap:balance]"
+          >
+            If you had to build a project management tool in the age of AI, what would it look like?
+          </h2>
+          <IntroSeries videos={intro} firstOnly />
         </section>
 
         {/* ============ STAT BAND ============ */}
@@ -170,34 +178,15 @@ export default function Home() {
           </p>
 
           <ol className="mt-11 grid list-none grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {JOURNEY.map((step, i) => {
-              const next = step.status === 'Next'
-              return (
-                <li
-                  key={step.title}
-                  className={`flex flex-col rounded-[18px] border p-6 ${
-                    next ? 'border-dashed border-brand-dark/30 bg-white' : 'border-brand-dark/10 bg-white'
-                  }`}
-                >
-                  <div className="mb-5 flex items-center justify-between gap-3">
-                    <span className="font-display text-[15px] font-bold text-brand-700" aria-hidden="true">
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
-                    <span
-                      className={`rounded-full px-2.5 py-1 font-display text-[11.5px] font-bold uppercase tracking-[0.06em] ${
-                        next ? 'bg-brand-dark/[0.06] text-brand-dark/80' : 'bg-brand-50 text-brand-700'
-                      }`}
-                    >
-                      {next ? 'Next' : '✓ Built'}
-                    </span>
-                  </div>
-                  <h3 className="mb-2 font-display text-xl font-bold tracking-tight text-brand-dark">
-                    {step.title}
-                  </h3>
-                  <p className="text-base leading-[1.5] text-brand-dark/75">{step.body}</p>
-                </li>
-              )
-            })}
+            {JOURNEY.map((step, i) => (
+              <li key={step.title} className="flex flex-col rounded-[18px] border border-brand-dark/10 bg-white p-6">
+                <span className="mb-5 font-display text-[15px] font-bold text-brand-700" aria-hidden="true">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="mb-2 font-display text-xl font-bold tracking-tight text-brand-dark">{step.title}</h3>
+                <p className="text-base leading-[1.5] text-brand-dark/75">{step.body}</p>
+              </li>
+            ))}
           </ol>
         </section>
 
@@ -331,7 +320,7 @@ export default function Home() {
               href="/philosophy"
               className="inline-flex min-h-[48px] items-center whitespace-nowrap rounded-full bg-white px-[24px] font-display text-[16px] font-semibold text-brand-dark transition-colors hover:bg-brand-50"
             >
-              See inside the black box →
+              Read the philosophy →
             </Link>
           </div>
           <div className="rounded-3xl border border-brand-200 bg-brand-50 p-8 sm:p-10">

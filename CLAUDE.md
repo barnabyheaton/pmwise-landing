@@ -132,6 +132,15 @@ reds/pinks.
 - **Status pills, badges, legends** — the meaning is in the word, never the colour
   alone (1.4.1).
 
+## RAY's page (`/ray`), 31 Dec 2026
+
+- The short guides come across from `pmwise-app` with `scripts/bring-ray-across.mjs`. **Only guides Barnaby has
+  marked checked**; never edit `content/ray.json`.
+- The six intro videos are his, recorded for the website on 31 Dec 2026, long form on purpose. Their words are in
+  `content/intro.json`, from the captions; the cuts are in `pmwise-core` `scripts/recordings/cut_intro.py`.
+- The stingray is his drawing, in his teals (`ray-dark`, `ray-light`), for RAY's mark alone. Magenta is still the brand.
+- `app/ray/page.jsx` says at the top which lines are his and which are a session's.
+
 ## Stack notes
 
 - **Email:** info@, support@ and barnaby@pmwise.ai all reach the same mailbox (Barnaby,

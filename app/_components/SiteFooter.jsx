@@ -3,6 +3,7 @@ import pmwiseIcon from '../pmwise_icon_color.png'
 
 const LINKS = [
   { href: '/#how-it-works', label: 'How it works' },
+  { href: '/ray', label: 'Meet RAY' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/security', label: 'Security' },
