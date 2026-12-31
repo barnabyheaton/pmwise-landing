@@ -3,7 +3,7 @@
 // monthly allowance, which the app shares). Captions and posters are this site's own files, as <track> requires.
 //
 // ⚑ The files are in PRODUCTION Supabase, bucket `public-media`, folder `videos`, under the names they have in his Drive,
-// so he uploads them as they are: pmwise-app docs/procedures/upload-ray-sampler.md. Only the sampler goes there; the other
+// so he uploads them as they are: pmwise-app docs/procedures/walk-meet-ray.md. Only the sampler goes there; the other
 // twelve are for people signed in to PMWISE.
 const BUCKET = 'https://bmvpxqhuqurazsuufgdk.supabase.co/storage/v1/object/public/public-media/videos/'
 
