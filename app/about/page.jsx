@@ -96,8 +96,8 @@ export default function AboutPage() {
           </div>
 
           {/* Section 5 — Barnaby's words, 26 Sep 2026. Commas added around the "Problem to
-              Plan" clause so it parses. Brought up to date 31 Dec 2026: the alpha sentence is his,
-              "is built. So is" and "We were" are a session's. The "how it's built" link waits for that page to exist. */}
+              Plan" clause so it parses. Brought up to date 31 Dec 2026: from "We were hoping" on is his,
+              word for word; "is built. So is" is a session's. The "how it's built" link waits for that page to exist. */}
           <hr className="my-14 border-brand-dark/15" />
           <h2 className="mb-6 font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tracking-[-0.02em]">
             Where are we?
@@ -109,8 +109,11 @@ export default function AboutPage() {
               call &ldquo;Do, Doing, Done&rdquo; or &ldquo;Do to Done&rdquo;.
             </p>
             <p>
-              We were hoping to be done by Christmas(!) We will have our first alpha in January 2027,
-              so we&rsquo;re pretty close to the original plan.
+              We were hoping to be done by Christmas(!)
+            </p>
+            <p>
+              We finished the development of PMWise in late December 2026. We will be starting alpha
+              testing in January 2027.
             </p>
           </div>
 
