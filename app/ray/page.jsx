@@ -17,7 +17,7 @@ export const metadata = {
 //          "I am an AI guide…": pmwise-core docs/wiki/pages/ray.md (his answers of 13 Nov 2026)
 //   HIS    "If you had to build a project management tool in the age of AI…": the first of the six videos, 31 Dec 2026
 //   SESSION'S, his to strike: every other heading and label, the three cards in CAN, and the buttons
-// ⚠️ CAN must be true of app.pmwise.ai: don't merge this page until RAY is promoted to production.
+// ⚠️ CAN is true of app.pmwise.ai only once RAY is promoted there. Published before that on his word (31 Dec 2026): nobody else can sign in yet.
 const CAN = [
   { title: 'Watch', body: 'The how-to video for the screen you’re on opens beside you, so you can follow along as you watch.' },
   { title: 'Read', body: 'A short guide to the screen, and a deeper dive when you want one.' },

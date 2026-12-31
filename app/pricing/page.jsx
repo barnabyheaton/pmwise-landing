@@ -115,12 +115,9 @@ export default function PricingPage() {
           <p className="mb-4 font-display text-sm font-semibold uppercase tracking-[0.1em] text-brand-700">
             Pricing
           </p>
-          <h1 className="mx-auto max-w-[18ch] font-display text-[clamp(36px,5.4vw,60px)] font-bold leading-[1.02] tracking-[-0.03em] text-brand-dark [text-wrap:balance]">
-            A whole team of trusted advisors, for less than a sushi roll.
-          </h1>
-          <p className="mx-auto mt-5 max-w-[50ch] text-[clamp(18px,2vw,21px)] leading-[1.5] text-brand-dark/75 [text-wrap:pretty]">
+          <h1 className="mx-auto max-w-[22ch] font-display text-[clamp(34px,5vw,56px)] font-bold leading-[1.02] tracking-[-0.03em] text-brand-dark [text-wrap:balance]">
             Readers are free. You pay only for the people who change things.
-          </p>
+          </h1>
 
           <div
             role="note"
