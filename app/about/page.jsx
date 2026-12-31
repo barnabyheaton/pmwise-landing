@@ -22,7 +22,7 @@ export default function AboutPage() {
           <p className="font-display text-[clamp(26px,3.4vw,38px)] font-semibold leading-[1.25] tracking-[-0.015em] [text-wrap:pretty]">
             PMWise is the tool I wish I had had for the last 20 years.
           </p>
-          <p className="mt-6 font-display text-[clamp(20px,2.4vw,26px)] font-medium leading-[1.35] text-brand-dark/85 [text-wrap:pretty]">
+          <p className="mt-4 font-display text-[clamp(20px,2.4vw,26px)] font-medium leading-[1.35] text-brand-dark/85 [text-wrap:pretty]">
             An intelligent PM tool written by project managers, for project managers. Now you can
             use it too.
           </p>
@@ -30,8 +30,7 @@ export default function AboutPage() {
           {/* Section 2 (his 20 years in project management) removed at his instruction, 31 Dec 2026. */}
           {/* Section 3 — Barnaby's words, 26 Sep 2026. Typos fixed; second "The issue is" cut
               and the closing line replaced, both at his instruction. */}
-          <hr className="my-14 border-brand-dark/15" />
-          <div className="space-y-6 text-[20px] leading-[1.65] text-brand-dark/85">
+          <div className="mt-8 space-y-5 text-[20px] leading-[1.65] text-brand-dark/85">
             <p>
               We have all seen the building shows, happy couple with big dreams and the host asks
               &lsquo;how long and how much&rsquo;. Cut to the end of the show, years behind and way
@@ -69,11 +68,11 @@ export default function AboutPage() {
           </div>
 
           {/* Section 5 — Barnaby's words, 31 Dec 2026, word for word. The "how it's built" link waits for that page to exist. */}
-          <hr className="my-14 border-brand-dark/15" />
-          <h2 className="mb-6 font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tracking-[-0.02em]">
+          <hr className="my-10 border-brand-dark/15" />
+          <h2 className="mb-4 font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tracking-[-0.02em]">
             Where are we?
           </h2>
-          <div className="space-y-6 text-[20px] leading-[1.65] text-brand-dark/85">
+          <div className="space-y-2 text-[20px] leading-[1.65] text-brand-dark/85">
             <p>We started building in February 2026.</p>
             <p>We hoped to be finished by Christmas 2026(!).</p>
             <p>We finished the development of PMWise in late December 2026.</p>
@@ -83,7 +82,7 @@ export default function AboutPage() {
 
           {/* Track record removed at his instruction, 31 Dec 2026. */}
           {/* Section 6 — Barnaby's words, 26 Sep 2026. Comma added before the address. */}
-          <hr className="my-14 border-brand-dark/15" />
+          <hr className="my-10 border-brand-dark/15" />
           <p className="text-[20px] leading-[1.65] text-brand-dark/85">
             If you would like to talk to me about how to apply Define Plan Solve or join PMWise when it is ready,{' '}
             <a
@@ -96,7 +95,7 @@ export default function AboutPage() {
           </p>
 
           {/* Acknowledgement of Country — kept at his instruction (26 Sep 2026). */}
-          <hr className="my-14 border-brand-dark/15" />
+          <hr className="my-10 border-brand-dark/15" />
           <p className="text-[17px] leading-[1.6] text-brand-dark/80">
             PMWISE is made in Cygnet, in the Huon Valley, on the land of the Melukerdee people, one
             of the palawa nations of lutruwita/Tasmania. I acknowledge them as the Traditional
