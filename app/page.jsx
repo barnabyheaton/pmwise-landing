@@ -2,6 +2,8 @@ import Link from 'next/link'
 import SiteHeader, { FOUNDER_MAILTO } from './_components/SiteHeader'
 import SiteFooter from './_components/SiteFooter'
 import ProductGlimpse from './_components/ProductGlimpse'
+import IntroSeries from './_components/IntroSeries'
+import intro from '../content/intro.json'
 
 export const metadata = {
   title: 'PMWISE.AI — A whole team of trusted advisors, for less than a sushi roll',
@@ -116,6 +118,19 @@ export default function Home() {
 
             <ProductGlimpse />
           </div>
+        </section>
+
+        {/* ============ INTRO VIDEO ============
+            His yes, 31 Dec 2026: the first of his six on the homepage. The heading is his, from that video; the eyebrow is a session's. */}
+        <section aria-labelledby="intro-h" className="mx-auto max-w-[1120px] px-4 pb-[88px] pt-6 sm:px-6">
+          <p className="mb-3.5 font-display text-sm font-semibold uppercase tracking-[0.1em] text-brand-700">Meet Barnaby</p>
+          <h2
+            id="intro-h"
+            className="max-w-[24ch] font-display text-[clamp(28px,3.8vw,42px)] font-bold leading-[1.08] tracking-[-0.02em] text-brand-dark [text-wrap:balance]"
+          >
+            If you had to build a project management tool in the age of AI, what would it look like?
+          </h2>
+          <IntroSeries videos={intro} firstOnly />
         </section>
 
         {/* ============ STAT BAND ============ */}

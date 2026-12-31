@@ -1,26 +1,36 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import Link from 'next/link'
+import { useEffect, useRef, useState } from 'react'
 
 // Barnaby's six-part introduction (31 Dec 2026), one player and the list. ⚑ His ask: *"can each one have an end card that links
 // to the next in the chain?"* The card is drawn into each video's last five seconds; a video can't hold a link, so the button
 // over the card is here, and the same button sits under the player for phones and for anybody who doesn't wait for the card.
 // It never plays the next one by itself. Captions on, transcript beside it, nothing downloaded until play is pressed.
+// `firstOnly`: the homepage's (his yes, 31 Dec 2026: *"the first on the homepage"*). Part 1 alone, and Next goes to RAY's page at
+// part 2 (/ray#what-is-it: every part's slug works as an address there). The card fades out in the file, so the player stops on it.
 // The files are in PRODUCTION Supabase, bucket `public-media`, folder `videos`: pmwise-app docs/procedures/walk-meet-ray.md.
 const BUCKET = 'https://bmvpxqhuqurazsuufgdk.supabase.co/storage/v1/object/public/public-media/videos/'
 const END_CARD = 5
+const STOP = 0.7
 const time = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 
-export default function IntroSeries({ videos }) {
+function NextButton({ href, onPress, className, children }) {
+  return href ? <Link href={href} className={className}>{children}</Link> : <button type="button" onClick={onPress} className={className}>{children}</button>
+}
+
+export default function IntroSeries({ videos, firstOnly = false }) {
   const [at, setAt] = useState(0)
   const [ending, setEnding] = useState(false)
   const player = useRef(null)
+  const stopped = useRef(false)
   const v = videos[at]
   const next = videos[at + 1]
 
   const go = (i) => {
     setAt(i)
     setEnding(false)
+    stopped.current = false
     // The new video is in place after this render: play it, and move the keyboard to it, since the button pressed may be gone.
     requestAnimationFrame(() => requestAnimationFrame(() => {
       player.current?.focus()
@@ -28,8 +38,35 @@ export default function IntroSeries({ videos }) {
     }))
   }
 
+  // /ray#define opens on Define, stopped: a link from somewhere else never starts a video by itself.
+  useEffect(() => {
+    if (firstOnly) return
+    const open = () => {
+      const i = videos.findIndex((x) => `#${x.slug}` === window.location.hash)
+      if (i < 0) return
+      setAt(i)
+      setEnding(false)
+      stopped.current = false
+      document.getElementById('watch')?.scrollIntoView()
+    }
+    open()
+    window.addEventListener('hashchange', open)
+    return () => window.removeEventListener('hashchange', open)
+  }, [videos, firstOnly])
+
+  const onTime = (e) => {
+    const p = e.currentTarget
+    const left = p.duration - p.currentTime
+    setEnding(left <= END_CARD)
+    if (left > END_CARD) stopped.current = false
+    else if (next && left <= STOP && !stopped.current) {
+      stopped.current = true
+      p.pause()
+    }
+  }
+
   return (
-    <div className="mt-9 grid gap-8 lg:grid-cols-[1.55fr_0.65fr]">
+    <div className={firstOnly ? 'mt-9 max-w-[860px]' : 'mt-9 grid gap-8 lg:grid-cols-[1.55fr_0.65fr]'}>
       <div>
         <div className="relative">
           <video
@@ -40,7 +77,7 @@ export default function IntroSeries({ videos }) {
             playsInline
             poster={`/media/intro/${v.slug}.png`}
             aria-label={`${v.title}: part ${at + 1} of ${videos.length}, Barnaby Heaton introducing PMWISE`}
-            onTimeUpdate={(e) => setEnding(e.currentTarget.duration - e.currentTarget.currentTime <= END_CARD)}
+            onTimeUpdate={onTime}
             className="aspect-video w-full rounded-lg bg-brand-dark"
           >
             <source src={BUCKET + encodeURIComponent(v.file)} type="video/mp4" />
@@ -48,13 +85,13 @@ export default function IntroSeries({ videos }) {
             Your browser cannot play this video. The transcript below has every word of it.
           </video>
           {ending && next && (
-            <button
-              type="button"
-              onClick={() => go(at + 1)}
+            <NextButton
+              href={firstOnly ? `/ray#${next.slug}` : null}
+              onPress={() => go(at + 1)}
               className="on-dark absolute right-6 top-6 hidden min-h-[48px] items-center rounded-full bg-brand-500 px-6 font-display text-[17px] font-semibold text-white transition-colors hover:bg-brand-600 sm:inline-flex"
             >
               Play {next.title}
-            </button>
+            </NextButton>
           )}
         </div>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
@@ -62,13 +99,13 @@ export default function IntroSeries({ videos }) {
             {v.title} <span className="font-normal text-brand-dark/75">· part {at + 1} of {videos.length}</span>
           </p>
           {next && (
-            <button
-              type="button"
-              onClick={() => go(at + 1)}
+            <NextButton
+              href={firstOnly ? `/ray#${next.slug}` : null}
+              onPress={() => go(at + 1)}
               className="inline-flex min-h-[44px] items-center rounded-full bg-brand-700 px-5 font-display text-[16px] font-semibold text-white transition-colors hover:bg-brand-800"
             >
               Next: {next.title}
-            </button>
+            </NextButton>
           )}
         </div>
         <details key={`words-${v.slug}`} className="mt-4 rounded-lg border border-brand-dark/55 px-4 py-3">
@@ -80,7 +117,7 @@ export default function IntroSeries({ videos }) {
           </div>
         </details>
       </div>
-      <ol className="list-none space-y-2">
+      {!firstOnly && <ol className="list-none space-y-2">
         {videos.map((x, i) => (
           <li key={x.slug}>
             <button
@@ -99,7 +136,7 @@ export default function IntroSeries({ videos }) {
             </button>
           </li>
         ))}
-      </ol>
+      </ol>}
     </div>
   )
 }
