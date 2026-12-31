@@ -7,7 +7,7 @@ const LINKS = [
   { href: '/pricing', label: 'Pricing' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/security', label: 'Security' },
-  { href: '/about', label: 'About Barnaby' },
+  { href: '/about', label: 'About' },
   { href: 'https://www.linkedin.com/company/pmwise-ai/', label: 'LinkedIn' },
   { href: 'mailto:support@pmwise.ai?subject=Contact%20%E2%80%94%20PMWise', label: 'support@pmwise.ai' },
 ]

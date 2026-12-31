@@ -297,7 +297,7 @@ export default function Home() {
                 href="/about"
                 className="mt-6 inline-flex min-h-[44px] items-center font-display text-[17px] font-semibold text-brand-700 underline underline-offset-[4px] hover:text-brand-800"
               >
-                Read Barnaby&rsquo;s story →
+                About PMWise →
               </Link>
             </div>
           </div>
@@ -381,7 +381,7 @@ export default function Home() {
               Got a change you want to manage like a pro?
             </h2>
             <p className="mx-auto mb-9 max-w-[46ch] text-[clamp(18px,2vw,21px)] leading-[1.5] text-white/85 [text-wrap:pretty]">
-              We are still building, and early conversations shape what comes next. Tell us about
+              We start alpha testing in January 2027, and early conversations shape what comes next. Tell us about
               your project.
             </p>
             <a

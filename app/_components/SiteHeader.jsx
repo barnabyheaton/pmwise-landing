@@ -30,7 +30,7 @@ export default function SiteHeader({ current }) {
       </a>
       <header className="sticky top-0 z-50 border-b border-brand-dark/10 bg-white/90 backdrop-blur-md backdrop-saturate-150">
         <div className="mx-auto flex max-w-[1120px] items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <Link href="/" className="flex items-center gap-2.5 text-brand-dark no-underline">
+          <Link href="/" className="flex shrink-0 items-center gap-2.5 text-brand-dark no-underline">
             <img src={pmwiseIcon.src} alt="" width={30} height={30} className="h-[30px] w-[30px]" />
             <span className="font-display text-xl font-bold tracking-tight">
               PMWISE<span className="text-brand-700">.AI</span>
@@ -51,17 +51,19 @@ export default function SiteHeader({ current }) {
                 </li>
               ))}
             </ul>
-            {/* Small screens keep the one link people come for; the rest are in the footer. */}
+            {/* Small screens keep the one link people come for; the rest are in the footer. Under
+                460px there is no room for it: it ran into the wordmark and pushed the button off
+                the edge (31 Dec 2026), so phones get the wordmark and the button. */}
             <Link
               href="/pricing"
               aria-current={current === '/pricing' ? 'page' : undefined}
-              className="inline-flex min-h-[44px] items-center rounded-full px-3 font-display text-[15px] font-medium text-brand-dark/80 lg:hidden"
+              className="hidden min-h-[44px] items-center rounded-full px-3 font-display text-[15px] font-medium text-brand-dark/80 min-[460px]:inline-flex lg:hidden"
             >
               Pricing
             </Link>
             <a
               href={FOUNDER_MAILTO}
-              className="ml-1 inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full bg-brand-700 px-[18px] font-display text-[15px] font-semibold text-white transition-colors hover:bg-brand-800"
+              className="ml-1 inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full bg-brand-700 px-3.5 font-display text-[15px] min-[460px]:px-[18px] font-semibold text-white transition-colors hover:bg-brand-800"
             >
               Talk to Barnaby
             </a>
